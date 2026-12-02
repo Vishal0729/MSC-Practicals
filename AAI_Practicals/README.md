@@ -51,31 +51,39 @@ Most programs accept `--epochs N` for a faster demo, e.g.
 Practical 3: `--demo` runs a scripted chat. Practical 5: `--show` opens a window, `--video 0` uses the webcam.
 Practical 8: `--generate_only` reuses the saved fine-tuned model. Practical 9: `--generate` reuses generator.pth.
 
-All plots / generated images / saved models are written to an `outputs/` (or `generated_images/`) folder inside each practical.
 
-First, a one-time setup from the main folder:
 
+
+# How to Run the AAI Practicals
+
+## One-time setup (from the main folder)
+
+```bash
 pip install -r requirements.txt
+```
 
+## Run each practical
 
-Then cd into each practical's folder and run its command:
+`cd` into the practical's folder, then run its command.
 
-No.	Folder	Command1a	Practical_01_CNN_and_RNN	python Practical_1a_CNN_Image_Classification.py
-1b	Practical_01_CNN_and_RNN	python Practical_1b_RNN_LSTM_Sentiment.py
-2	Practical_02_NLP_Sentiment_Analysis	python Practical_2_NLP_Sentiment_Analysis.py
-3	Practical_03_Transformer_Chatbot	python Practical_3_Transformer_Chatbot.py (type exit to quit)
-4	Practical_04_Recommendation_System	python Practical_4_Recommendation_System.py --user 5
-5	Practical_05_Object_Detection	python Practical_5_Object_Detection.py --show
-6	Practical_06_GAN_TensorFlow	python Practical_6_GAN_Realistic_Images.py
-7	Practical_07_Reinforcement_Learning	python Practical_7_Reinforcement_Learning.py
-8	Practical_08_Text_Generation_GPT2	python Practical_8_Text_Generation_GPT2.py
-9	Practical_09_GAN_PyTorch	python Practical_9_GAN_PyTorch_Image_Generation.py
-10a	Practical_10_Hyperparameter_Optimization	python Practical_10a_Evolutionary_Algorithm_Tuning.py
-10b	Practical_10_Hyperparameter_Optimization	python Practical_10b_Bayesian_Optimization_Tuning.py
+| No. | Folder | Command |
+|---|---|---|
+| 1a | Practical_01_CNN_and_RNN | `python Practical_1a_CNN_Image_Classification.py` |
+| 1b | Practical_01_CNN_and_RNN | `python Practical_1b_RNN_LSTM_Sentiment.py` |
+| 2 | Practical_02_NLP_Sentiment_Analysis | `python Practical_2_NLP_Sentiment_Analysis.py` |
+| 3 | Practical_03_Transformer_Chatbot | `python Practical_3_Transformer_Chatbot.py` (type `exit` to quit) |
+| 4 | Practical_04_Recommendation_System | `python Practical_4_Recommendation_System.py --user 5` |
+| 5 | Practical_05_Object_Detection | `python Practical_5_Object_Detection.py --show` |
+| 6 | Practical_06_GAN_TensorFlow | `python Practical_6_GAN_Realistic_Images.py` |
+| 7 | Practical_07_Reinforcement_Learning | `python Practical_7_Reinforcement_Learning.py` |
+| 8 | Practical_08_Text_Generation_GPT2 | `python Practical_8_Text_Generation_GPT2.py` |
+| 9 | Practical_09_GAN_PyTorch | `python Practical_9_GAN_PyTorch_Image_Generation.py` |
+| 10a | Practical_10_Hyperparameter_Optimization | `python Practical_10a_Evolutionary_Algorithm_Tuning.py` |
+| 10b | Practical_10_Hyperparameter_Optimization | `python Practical_10b_Bayesian_Optimization_Tuning.py` |
 
-Tips:
+## Tips
 
-Keep the internet on for the first run of 1a, 1b, 2, 3, 4, 5, 6, 8 and 9. They download their datasets or models, and later runs reuse them.
-To run faster, add --epochs 3 to 1a, 1b, 4, 6, 8 or 9.
-To see a sample chat in Practical 3 without typing, use --demo.
-Plots and generated images are saved in an outputs/ folder inside each practical (generated_images/ for Practical 9).
+- Keep the internet on for the first run of 1a, 1b, 2, 3, 4, 5, 6, 8 and 9. They download their datasets or models, and later runs reuse them.
+- To run faster, add `--epochs 3` to 1a, 1b, 4, 6, 8 or 9.
+- To see a sample chat in Practical 3 without typing, use `--demo`.
+- Plots and generated images are saved in an `outputs/` folder inside each practical (`generated_images/` for Practical 9).
