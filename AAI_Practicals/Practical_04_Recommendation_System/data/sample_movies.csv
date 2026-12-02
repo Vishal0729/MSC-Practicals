@@ -1,0 +1,61 @@
+item_id,title,genre
+1,Mad Max: Fury Road,Action
+2,John Wick,Action
+3,The Dark Knight,Action
+4,Gladiator,Action
+5,Mission: Impossible - Fallout,Action
+6,War,Action
+7,Pathaan,Action
+8,KGF: Chapter 2,Action
+9,Baahubali 2,Action
+10,Die Hard,Action
+11,3 Idiots,Comedy
+12,Hera Pheri,Comedy
+13,Andaz Apna Apna,Comedy
+14,The Hangover,Comedy
+15,Superbad,Comedy
+16,Chhichhore,Comedy
+17,Golmaal,Comedy
+18,Welcome,Comedy
+19,Mr. Bean's Holiday,Comedy
+20,Home Alone,Comedy
+21,The Shawshank Redemption,Drama
+22,Forrest Gump,Drama
+23,Taare Zameen Par,Drama
+24,Dangal,Drama
+25,12th Fail,Drama
+26,The Pursuit of Happyness,Drama
+27,Swades,Drama
+28,Lagaan,Drama
+29,Udaan,Drama
+30,A Beautiful Mind,Drama
+31,Inception,Sci-Fi
+32,Interstellar,Sci-Fi
+33,The Matrix,Sci-Fi
+34,Avatar,Sci-Fi
+35,Robot,Sci-Fi
+36,Arrival,Sci-Fi
+37,Blade Runner 2049,Sci-Fi
+38,Koi... Mil Gaya,Sci-Fi
+39,Gravity,Sci-Fi
+40,The Martian,Sci-Fi
+41,Dilwale Dulhania Le Jayenge,Romance
+42,Titanic,Romance
+43,La La Land,Romance
+44,Jab We Met,Romance
+45,Notebook,Romance
+46,Kal Ho Naa Ho,Romance
+47,Yeh Jawaani Hai Deewani,Romance
+48,Pride and Prejudice,Romance
+49,Veer-Zaara,Romance
+50,Before Sunrise,Romance
+51,Drishyam,Thriller
+52,Andhadhun,Thriller
+53,Kahaani,Thriller
+54,Se7en,Thriller
+55,Gone Girl,Thriller
+56,Shutter Island,Thriller
+57,Talaash,Thriller
+58,Special 26,Thriller
+59,Prisoners,Thriller
+60,Zodiac,Thriller

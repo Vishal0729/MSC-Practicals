@@ -1,0 +1,11 @@
+tensorflow
+torch
+torchvision
+transformers
+scikit-learn
+scipy
+nltk
+numpy
+pandas
+matplotlib
+opencv-python
