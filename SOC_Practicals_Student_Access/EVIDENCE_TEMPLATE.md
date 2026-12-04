@@ -1,0 +1,11 @@
+# Practical evidence
+- Practical number and title:
+- Name / seat number:
+- Date and operating system or VM:
+- Input, course dataset or demo route used:
+- What I observed (commands, packet/frame numbers, time zone or outputs):
+- Screenshot names:
+- Conclusion:
+- Setup limitations or differences from the black book:
+- Route: live / provided capture or staff evidence / partial fallback
+- If blocked: missing file, tool or permission and what I requested
